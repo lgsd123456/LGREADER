@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Book icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,30 L38,78 C38,78 54,72 54,72 L54,24 C54,24 38,30 38,30 Z"/>
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M54,24 L54,72 C54,72 70,78 70,78 L70,30 C70,30 54,24 54,24 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M42,40 L50,37 M42,46 L50,43 M42,52 L50,49 M42,58 L50,55"/>
+</vector>
